@@ -1,0 +1,214 @@
+
+  .prediction-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px; /* adds space around everything */
+    margin-top: 55px; /* push below navbar */
+  }
+  
+  
+  
+  .prediction-container {
+   
+    max-width: 600px;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding-top: 130px;
+    height: 83vh;
+   
+  
+  
+  }
+  
+  .prediction-title {
+    font-size: 30px;
+    color: #1d4ed8;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top:0;
+  }
+  
+  
+  .form-container {
+    position: relative;
+    backdrop-filter: blur(4px); /* Optional: subtle blur on container too */
+    background: rgba(255, 255, 255, 0.8);
+    padding: 2rem;
+    border-radius: 30px;
+  }
+  
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .form-label {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #555;
+  }
+  
+  .form-input {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 16px;
+    color: #333;
+    background-color: #f4f7fb;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .form-input:focus {
+    border-color: #1d4ed8;
+    box-shadow: 0 0 5px rgba(29, 78, 216, 0.3);
+  }
+  
+  .submit-button {
+    width: 100%;
+    padding: 16px;
+    background-color: #1d4ed8;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .submit-button:hover {
+    background-color: #2563eb;
+  }
+  
+  .submit-button:disabled {
+    background-color: #a1c4ff;
+    cursor: not-allowed;
+  }
+  
+  .error-message {
+    background-color: #fff7f7;
+    color: #e53e3e;
+    border: 1px solid #e53e3e;
+    padding: 12px;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .result-container {
+     background-color: #e0f7fa;
+    padding: 25px;
+    margin-top: 1px;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    transform: translateY(-60px);/* this moves it upward  */
+    height: 105vh;
+   
+}
+  
+  
+  .result-title {
+    font-size: 24px;
+    color: #002c79;
+    font-weight: bold;
+    margin-bottom: 5px;
+    
+  }
+  
+  .result-item {
+    margin-bottom: 20px;
+    text-align: left;
+  }
+  
+  .result-label {
+    font-size: 18px;
+    color: #002c79;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  
+  .result-description {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+    text-align: center;
+    margin-top: 10px;
+  }
+  
+  .result-animation {
+    display: flex;
+    justify-content: center;
+    margin: 15px 0;
+    text-align: center;
+  }
+  
+  .result-animation img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-top: 10px;
+  }
+  
+  @media (max-width: 768px) {
+    .prediction-container,
+    .result-container {
+      padding: 20px;
+      max-width: 90%;
+      width: 100%;
+    }
+    .prediction-wrapper {
+      flex-direction: column;
+      align-items: center;
+      margin-top: 100px;
+    }
+  
+    .prediction-title {
+      font-size: 26px;
+    }
+  
+    .form-input,
+    .submit-button {
+      font-size: 14px;
+    }
+  
+    .submit-button {
+      padding: 14px;
+    }
+    
+    .result-container {
+      padding: 20px;
+    }
+  
+    .result-title {
+      font-size: 22px;
+    }
+  }
+   
+
+
+
+
+    

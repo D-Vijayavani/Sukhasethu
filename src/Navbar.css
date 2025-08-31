@@ -1,0 +1,77 @@
+/* Navbar General Styling */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  background-color: #8dd7fa; /* Very light blue medical feel */
+  padding: 5px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* Brand / Logo */
+.navbar .navbar-brand {
+  font-size: 26px;
+  font-weight: bold;
+  color:  #023e8a; /* Medical blue */
+}
+
+.navbar .navbar-brand:hover {
+  color:  #0077b6; /* Darker blue on hover */
+  text-decoration: none;
+}
+
+/* Nav Links */
+.navbar-nav .nav-link {
+  color: #333;
+  font-weight: 600;
+  font-size: 17px;
+  margin-right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #0077b6;
+}
+
+/* Active/Selected Link */
+.navbar-nav .nav-item.active .nav-link {
+  color: #0077b6;
+  border-bottom: 2px solid #0077b6;
+}
+
+/* BMI Calculator special style */
+.navbar-nav .nav-item:nth-child(4) .nav-link {
+  color: #060806;
+}
+
+/* Login button style */
+.navbar-nav .nav-item:last-child .nav-link {
+  background-color: #0077b6;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.navbar-nav .nav-item:last-child .nav-link:hover {
+  background-color: #005f99;
+}
+
+/* Responsive Collapse Button */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(0,0,0, 0.7)' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
